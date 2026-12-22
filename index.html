@@ -92,6 +92,7 @@ redirect_from:
     .cover.bike-cover { aspect-ratio: 16 / 9; object-fit: contain; height: auto; background: #fff; }
     .record-list { list-style: none; margin: 0; padding: 0; }
     .record-list li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; }
+    .record-list li + li { margin-top: 14px; }
     .record-list h3 { margin: 0; font: bold 1rem/1.45 Arial, "Malgun Gothic", sans-serif; }
     .record-list p { margin: 3px 0 0; font-size: .87rem; line-height: 1.55; }
     .record-list .record-date { margin-top: 2px; color: var(--muted); font-size: .75rem; }
@@ -99,6 +100,7 @@ redirect_from:
     @media (max-width: 520px) {
       .record-list li { grid-template-columns: 1fr; gap: 3px; }
     }
+    .profile-art { display: block; aspect-ratio: 228 / 183; height: auto; object-fit: cover; }
   </style>
 </head>
 <body>
@@ -110,7 +112,7 @@ redirect_from:
     </header>
     <div class="layout">
       <aside aria-label="Profile and education">
-        <div class="portrait art" role="img" aria-label="Watercolor JH initials with flowers and a pink bow" style="aspect-ratio:228/183;background-size:614.035088% 430.054645%;background-position:5.716724% 15.728477%"></div>
+        <img class="portrait profile-art" src="/jh-profile-ribbon.png" alt="Hand-drawn red JH initials with a ribbon, a ballet flat, and stars" width="1254" height="1254">
         <div>
           <h2 class="profile-heading mono">PROFILE / <span lang="ko">허지혜</span></h2>
           <article>
@@ -189,6 +191,42 @@ redirect_from:
               <h3><span lang="ko">부산광역시장상 우수상</span> (Busan Metropolitan City Mayor’s Award, Excellence Prize)</h3>
               <p lang="ko">「지산학 협력 교육과정 개설 및 PBL 지원사업」, 부산대학교 (책임교수: 강상우, 참여교수: 배혜림)</p>
               <a lang="ko" class="certificate-link" href="https://kimtakong.github.io/images/award_busan_mayor_2026.jpg" aria-label="부산광역시장상 우수상 상장 보기, 2026년 11월 26일">상장 보기 <span lang="en">(View certificate)</span> <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="work" id="academic-activities" aria-labelledby="academic-activities-heading">
+        <div class="work-heading">
+          <h2 id="academic-activities-heading">Academic Activities</h2>
+        </div>
+        <ul class="record-list">
+          <li>
+            <p class="record-date mono"><time datetime="2026">2026</time></p>
+            <div>
+              <h3>DeepLearn 2026</h3>
+              <p>13th International School on Deep Learning</p>
+            </div>
+          </li>
+          <li>
+            <p class="record-date mono"><time datetime="2026">2026</time></p>
+            <div>
+              <h3>Machine Learning for Healthcare Summer School 2026</h3>
+              <p>Studied machine learning applications in healthcare and recent trends in machine learning research.</p>
+              <p lang="ko">의료 분야 머신러닝 및 최신 머신러닝 연구 동향 학습</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="work" id="experience" aria-labelledby="experience-heading">
+        <div class="work-heading">
+          <h2 id="experience-heading">Experience</h2>
+        </div>
+        <ul class="record-list">
+          <li>
+            <p class="record-date mono"><time datetime="2026-08-10">2026.08.10</time> – <time datetime="2026-08-14">08.14</time></p>
+            <div>
+              <h3>Total Soft Bank Ltd. (<span lang="ko">㈜토탈소프트뱅크</span>)</h3>
+              <p>Intern</p>
             </div>
           </li>
         </ul>
