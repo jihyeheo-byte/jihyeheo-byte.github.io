@@ -90,6 +90,15 @@ redirect_from:
     @media (max-width: 365px) { .grid { grid-template-columns: 1fr; } }
 
     .cover.bike-cover { aspect-ratio: 16 / 9; object-fit: contain; height: auto; background: #fff; }
+    .record-list { list-style: none; margin: 0; padding: 0; }
+    .record-list li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; }
+    .record-list h3 { margin: 0; font: bold 1rem/1.45 Arial, "Malgun Gothic", sans-serif; }
+    .record-list p { margin: 3px 0 0; font-size: .87rem; line-height: 1.55; }
+    .record-list .record-date { margin-top: 2px; color: var(--muted); font-size: .75rem; }
+    .certificate-link { display: inline-block; margin-top: 7px; font-size: .85rem; font-weight: 700; text-underline-offset: .2em; }
+    @media (max-width: 520px) {
+      .record-list li { grid-template-columns: 1fr; gap: 3px; }
+    }
   </style>
 </head>
 <body>
@@ -154,6 +163,36 @@ redirect_from:
 </article>
 </div>
         </section>
+      <section class="work" id="research-projects" aria-labelledby="research-projects-heading">
+        <div class="work-heading">
+          <h2 id="research-projects-heading">Research Projects</h2>
+        </div>
+        <ul class="record-list">
+          <li>
+            <p class="record-date mono"><time datetime="2026-04">2026.04</time> – <time datetime="2026-11">2026.11</time></p>
+            <div>
+              <h3>AI-Based Container Yard Dwell Time Prediction Model for Improving Terminal Productivity at the Port of Busan</h3>
+              <p lang="ko">부산항 터미널 생산성 향상을 위한 AI 기반 컨테이너 야드 체류시간 예측 모델 개발</p>
+              <p>Funded by Busan Techno Park (<span lang="ko">부산테크노파크</span>). Participating researcher.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section class="work" id="honors-and-awards" aria-labelledby="honors-and-awards-heading">
+        <div class="work-heading">
+          <h2 id="honors-and-awards-heading">Honors and Awards</h2>
+        </div>
+        <ul class="record-list">
+          <li>
+            <p class="record-date mono"><time datetime="2026-11">2026.11</time></p>
+            <div>
+              <h3><span lang="ko">부산광역시장상 우수상</span> (Busan Metropolitan City Mayor’s Award, Excellence Prize)</h3>
+              <p lang="ko">「지산학 협력 교육과정 개설 및 PBL 지원사업」, 부산대학교 (책임교수: 강상우, 참여교수: 배혜림)</p>
+              <a lang="ko" class="certificate-link" href="https://kimtakong.github.io/images/award_busan_mayor_2026.jpg" aria-label="부산광역시장상 우수상 상장 보기, 2026년 11월 26일">상장 보기 <span lang="en">(View certificate)</span> <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+        </ul>
+      </section>
       </main>
     </div>
     <footer class="mono">
