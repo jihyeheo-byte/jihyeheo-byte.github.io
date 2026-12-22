@@ -100,7 +100,19 @@ redirect_from:
     @media (max-width: 520px) {
       .record-list li { grid-template-columns: 1fr; gap: 3px; }
     }
-    .profile-art { display: block; aspect-ratio: 228 / 183; height: auto; object-fit: cover; }
+    .profile-art { position: relative; aspect-ratio: 228 / 183; overflow: hidden; }
+    .profile-art img { display: block; position: absolute; inset: 50% 0 auto; width: 100%; height: auto; transform: translateY(-50%); }
+    .profile-art .profile-eyelids {
+      opacity: 0;
+      mask-image: radial-gradient(ellipse 24% 17% at 34% 40%, #000 83%, transparent 100%);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .profile-eyelids { animation: profile-blink 8.8s infinite; }
+    }
+    @keyframes profile-blink {
+      0%, 25%, 28.5%, 68%, 71.5%, 74.5%, 78%, 100% { opacity: 0; }
+      26.2%, 27.1%, 69.2%, 70.1%, 75.7%, 76.6% { opacity: 1; }
+    }
   </style>
 </head>
 <body>
@@ -112,7 +124,10 @@ redirect_from:
     </header>
     <div class="layout">
       <aside aria-label="Profile and education">
-        <img class="portrait profile-art" src="/jh-profile-ribbon.png" alt="Hand-drawn red JH initials with a ribbon, a ballet flat, and stars" width="1254" height="1254">
+        <div class="portrait profile-art">
+          <img src="/jh-profile-pearl.png" alt="Pink and ivory JH initials with pearl and ribbon details" width="2048" height="2048">
+          <img class="profile-eyelids" src="/jh-profile-pearl-blink.png" alt="" aria-hidden="true" width="1254" height="1254">
+        </div>
         <div>
           <h2 class="profile-heading mono">PROFILE / <span lang="ko">허지혜</span></h2>
           <article>
