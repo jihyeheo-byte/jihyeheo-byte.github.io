@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seoul Bike Demand Forecasting | Jihye Heo</title>
+  <link rel="stylesheet" href="/project-detail.css">
+  
+</head>
+<body>
+  <header class="case-bar">
+    <a href="/#projects">← Selected Projects</a>
+    <a href="/">Jihye Heo</a>
+  </header>
+  <main>
+    <article>
+      <header class="case-header">
+        <p class="case-category">Team project</p>
+        <h1>Seoul Bike Demand Forecasting</h1>
+      </header>
+      <img class="case-hero" src="/seoul-bike-cover.png" alt="Seoul Bike Demand Forecasting project cover">
+      <section class="case-text" aria-labelledby="project-question">
+        <h2 id="project-question">How many bikes will riders rent at each station tomorrow?</h2>
+        <p>Our team used public Seoul Bike rental records to forecast next-day demand by station. We split the data chronologically, trained a random forest on information available at prediction time, and compared it with simple rules such as last week&#x27;s count for the same weekday.</p>
+<p>The model averaged 13.38 rentals of absolute error in the spring test set. Its advantage over a recent same-weekday average narrowed in spring, and some of the largest misses occurred around the Han River on rainy days and holidays. The error analysis pointed to precipitation forecasts and better coverage for new stations as next steps.</p>
+        
+      </section>
+      <nav class="case-resources" aria-labelledby="related-links">
+        <h2 id="related-links">Related links</h2>
+        <ul><li><a href="https://github.com/jihyeheo-byte/seoul-bike-demand-forecasting">View on GitHub <span aria-hidden="true">↗</span></a></li></ul>
+      </nav>
+    </article>
+  </main>
+</body>
+</html>

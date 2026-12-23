@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PBL · Dwell Time | Jihye Heo</title>
+  <link rel="stylesheet" href="/project-detail.css">
+  
+</head>
+<body>
+  <header class="case-bar">
+    <a href="/#projects">← Selected Projects</a>
+    <a href="/">Jihye Heo</a>
+  </header>
+  <main>
+    <article>
+      <header class="case-header">
+        <p class="case-category">Team research</p>
+        <h1>PBL · Dwell Time</h1>
+      </header>
+      <img class="case-hero" src="/pbl-dwell-time-cover.png" alt="PBL · Dwell Time project cover">
+      <section class="case-text" aria-labelledby="project-question">
+        <h2 id="project-question">How early can a port terminal predict when a container will leave?</h2>
+        <p>A terminal chooses a yard slot as soon as a container is unloaded. Our team used 353,293 import containers unloaded at Busan Port in 2025 to estimate how long each container would remain in the yard. A two-stage LightGBM model first estimated probabilities across dwell-time bands, then used those probabilities to predict the number of hours.</p>
+<p>The initial prediction had a mean absolute error of 43.62 hours, compared with 48.88 hours for direct LightGBM regression. The model updated its estimate as cargo release, customs and pickup information arrived. A follow-up study would need to test how using these forecasts affects yard placement and container moves.</p>
+        <p class="case-note">Apr–Nov 2026 · Participating researcher · Funded by Busan Techno Park</p>
+      </section>
+      <nav class="case-resources" aria-labelledby="related-links">
+        <h2 id="related-links">Related links</h2>
+        <ul><li><a href="/#research-projects">Research project <span aria-hidden="true">↗</span></a></li></ul>
+      </nav>
+    </article>
+  </main>
+</body>
+</html>
