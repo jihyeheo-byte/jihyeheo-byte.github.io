@@ -30,10 +30,10 @@ a:focus-visible { outline: 2px solid #386782; outline-offset: 4px; }
 }
 h1 {
   margin: 0;
-  font: 900 clamp(2.05rem, 7vw, 4rem)/1.08 "Arial Black", "Segoe UI", sans-serif;
+  font: 900 clamp(1.8rem, 5vw, 2.45rem)/1.08 "Arial Black", "Segoe UI", sans-serif;
   letter-spacing: -.045em;
 }
-.case-hero { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background-color: #f4f4f4; }
+.case-hero { display: block; width: min(100%, 616px); margin-inline: auto; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background-color: #f4f4f4; }
 .case-text, .case-resources { width: min(100%, 780px); margin-inline: auto; }
 .case-text { padding: 26px 0 20px; }
 h2 { margin: 0 0 12px; font: 700 clamp(1.3rem, 3vw, 1.9rem)/1.25 Georgia, serif; }
