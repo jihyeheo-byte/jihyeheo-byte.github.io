@@ -100,7 +100,18 @@ redirect_from:
     @media (max-width: 520px) {
       .record-list li { grid-template-columns: 1fr; gap: 3px; }
     }
-    .profile-art { display: block; aspect-ratio: 228 / 183; height: auto; object-fit: cover; }
+    .profile-art { position: relative; aspect-ratio: 228 / 183; overflow: hidden; }
+    .profile-art img, .profile-blink { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+    .profile-art img { object-fit: cover; }
+    .profile-blink { display: none; pointer-events: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .profile-blink { display: block; }
+      .profile-eyelid { animation: profile-eyelid 8.8s ease-in-out infinite; }
+    }
+    @keyframes profile-eyelid {
+      0%, 30%, 34%, 76%, 80%, 83%, 87%, 100% { transform: translateY(-190px); }
+      31.7%, 32%, 77.7%, 78%, 84.7%, 85% { transform: translateY(0); }
+    }
     .project-dialog {
       width: min(940px, calc(100% - 32px));
       max-width: none;
@@ -187,7 +198,29 @@ redirect_from:
     </header>
     <div class="layout">
       <aside aria-label="Profile and education">
-        <img class="portrait profile-art" src="/jh-profile-red-ribbon.png" alt="Hand-drawn red JH initials with a ribbon, a ballet flat, and stars" width="1254" height="1254">
+        <div class="portrait profile-art">
+          <img src="/jh-profile-red-ribbon.png" alt="Hand-drawn red JH initials with a ribbon, a ballet flat, and stars" width="1254" height="1254">
+          <svg class="profile-blink" viewBox="0 0 1254 1254" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="jh-lid-color" x2="0" y2="1">
+                <stop stop-color="#fffaf6"/>
+                <stop offset="1" stop-color="#f7d9cf"/>
+              </linearGradient>
+              <clipPath id="jh-left-eye">
+                <path d="M 405,456 C 446,454 475,484 477,532 C 479,576 446,621 402,622 C 357,624 333,592 335,549 C 337,502 362,463 405,456 Z"/>
+              </clipPath>
+              <clipPath id="jh-right-eye">
+                <path d="M 538,447 C 579,442 607,472 609,514 C 612,556 587,601 548,606 C 505,612 478,581 478,539 C 478,490 498,454 538,447 Z"/>
+              </clipPath>
+            </defs>
+            <g clip-path="url(#jh-left-eye)">
+              <path class="profile-eyelid" d="M 315,412 H 495 V 610 Q 409,647 315,609 Z" fill="url(#jh-lid-color)" stroke="#262321" stroke-width="9" stroke-linejoin="round"/>
+            </g>
+            <g clip-path="url(#jh-right-eye)">
+              <path class="profile-eyelid" d="M 460,402 H 626 V 595 Q 538,632 460,592 Z" fill="url(#jh-lid-color)" stroke="#262321" stroke-width="9" stroke-linejoin="round"/>
+            </g>
+          </svg>
+        </div>
         <div>
           <h2 class="profile-heading mono">PROFILE / <span lang="ko">허지혜</span></h2>
           <article>
@@ -311,7 +344,7 @@ redirect_from:
       </section>
       <section class="work" id="experience" aria-labelledby="experience-heading">
         <div class="work-heading">
-          <h2 id="experience-heading">Experience</h2>
+          <h2 id="experience-heading">Internship</h2>
         </div>
         <ul class="record-list">
           <li>
