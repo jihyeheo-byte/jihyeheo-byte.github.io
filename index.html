@@ -60,6 +60,43 @@ redirect_from:
     .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
     .project { min-width: 0; }
     .project[hidden] { display: none; }
+    .project-award {
+      display: grid;
+      grid-template-columns: 1.6rem minmax(0, 1fr);
+      gap: .55rem;
+      margin-top: .7rem;
+      padding-top: .65rem;
+      border-top: 1px solid #ded9cc;
+      font-size: .8rem;
+      line-height: 1.35;
+    }
+    .project-award p { margin: 0; }
+    .project-award strong, .project-award-event { display: block; }
+    .project-award-event { color: #54514c; }
+    .award-medal {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 1.5rem;
+      height: 1.5rem;
+      border: 2px double #936925;
+      border-radius: 50%;
+      background: #f8edce;
+      color: #795419;
+      font-size: .75rem;
+      line-height: 1;
+    }
+    .award-medal::before, .award-medal::after {
+      position: absolute;
+      top: 100%;
+      width: .35rem;
+      height: .52rem;
+      background: #9a6d28;
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 73%, 0 100%);
+      content: "";
+    }
+    .award-medal::before { left: .19rem; transform: rotate(14deg); }
+    .award-medal::after { right: .19rem; transform: rotate(-14deg); }
     .cover { display: block; width: 100%; }
     .cover:hover { opacity: .87; }
     .category { margin: 10px 0 4px; font-size: .71rem; }
@@ -253,9 +290,19 @@ redirect_from:
               <button type="button" data-filter="personal" aria-controls="project-grid" aria-pressed="false">Personal</button>
             </div>
           </div>
-          <div class="grid" id="project-grid"><article class="project" data-category="team"><a href="/project-pbl-dwell-time.html" aria-label="Read about PBL · Dwell Time"><img class="cover" src="/pbl-dwell-time-cover.png" alt="Container dwell time research presentation cover" width="960" height="540" loading="lazy" style="height:auto"></a><p class="category mono">TEAM</p><h3><a href="/project-pbl-dwell-time.html">PBL · Dwell Time<span class="external-arrow" aria-hidden="true">↗</span></a></h3></article>
+          <div class="grid" id="project-grid"><article class="project" data-category="team"><a href="/project-pbl-dwell-time.html" aria-label="Read about PBL · Dwell Time"><img class="cover" src="/pbl-dwell-time-cover.png" alt="Container dwell time research presentation cover" width="960" height="540" loading="lazy" style="height:auto"></a><p class="category mono">TEAM</p><h3><a href="/project-pbl-dwell-time.html">PBL · Dwell Time<span class="external-arrow" aria-hidden="true">↗</span></a></h3>
+        <div class="project-award">
+          <span class="award-medal" aria-hidden="true">★</span>
+          <p><strong>Excellence Award</strong>Busan Metropolitan City Mayor’s Award<span class="project-award-event">Pusan National University PBL Program</span></p>
+        </div>
+      </article>
 <article class="project" data-category="team"><a href="/project-anchor-milieu.html" aria-label="Read about ANCHOR · Milieu"><img class="cover" src="/anchor-milieu-cover.png" alt="Busan residential fire analysis poster" width="960" height="540" loading="lazy" style="height:auto"></a><p class="category mono">TEAM</p><h3><a href="/project-anchor-milieu.html">ANCHOR · Milieu<span class="external-arrow" aria-hidden="true">↗</span></a></h3></article>
-<article class="project" data-category="team"><a href="/project-guardians.html" aria-label="Read about Guardians"><div class="cover art" role="img" aria-label="Guardians project poster and document review interface" style="aspect-ratio:224/126;background-size:625.000000% 624.603175%;background-position:73.724490% 51.134644%"></div></a><p class="category mono">TEAM</p><h3><a href="/project-guardians.html">Guardians<span class="external-arrow" aria-hidden="true">↗</span></a></h3></article>
+<article class="project" data-category="team"><a href="/project-guardians.html" aria-label="Read about Guardians"><div class="cover art" role="img" aria-label="Guardians project poster and document review interface" style="aspect-ratio:224/126;background-size:625.000000% 624.603175%;background-position:73.724490% 51.134644%"></div></a><p class="category mono">TEAM</p><h3><a href="/project-guardians.html">Guardians<span class="external-arrow" aria-hidden="true">↗</span></a></h3>
+        <div class="project-award">
+          <span class="award-medal" aria-hidden="true">★</span>
+          <p><strong>Excellence Award</strong>Hanwha Ocean CEO Award<span class="project-award-event">2026 K-Shipbuilding Hackathon</span></p>
+        </div>
+      </article>
 <article class="project" data-category="personal"><a href="/project-winter-festival-map.html" aria-label="Read about Winter Festival Map"><img class="cover" src="/winter-festival-cover.png" alt="Winter Festival Map poster" width="960" height="540" loading="lazy" style="height:auto"></a><p class="category mono">PERSONAL</p><h3><a href="/project-winter-festival-map.html">Winter Festival Map<span class="external-arrow" aria-hidden="true">↗</span></a></h3></article>
 <article class="project" data-category="team">
   <a href="/project-seoul-bike-demand.html" aria-label="Read about Seoul Bike Demand Forecasting">
